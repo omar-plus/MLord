@@ -61,6 +61,7 @@ import com.mlord.core.designsystem.component.ChapterRow
 import com.mlord.core.designsystem.component.EmptyState
 import com.mlord.core.designsystem.component.MangaCover
 import com.mlord.core.designsystem.component.sharedCover
+import com.mlord.core.designsystem.theme.MlordRadius
 import com.mlord.core.designsystem.theme.MlordSpacing
 import com.mlord.domain.model.Chapter
 import com.mlord.domain.model.Genre
@@ -404,7 +405,7 @@ private fun GenreChip(genre: Genre) {
         modifier = Modifier
             .background(
                 MaterialTheme.colorScheme.surfaceContainerHigh,
-                RoundedCornerShape(MlordSpacing.pill),
+                RoundedCornerShape(MlordRadius.pill),
             )
             .padding(horizontal = MlordSpacing.md, vertical = MlordSpacing.xs),
     )
