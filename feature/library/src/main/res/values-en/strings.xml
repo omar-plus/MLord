@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_title">My library</string>
+    <string name="lib_search_hint">Search the library</string>
+    <string name="lib_grid">Grid view</string>
+    <string name="lib_list">List view</string>
+    <string name="lib_view_grid">Switch to grid</string>
+    <string name="lib_view_list">Switch to list</string>
+    <string name="lib_sort">Sort</string>
+    <string name="lib_sort_recent">Recently added</string>
+    <string name="lib_sort_unread">Most unread chapters</string>
+    <string name="lib_sort_title">Title A–Z</string>
+    <string name="lib_close">Close</string>
+    <string name="lib_empty_title">Your library is empty</string>
+    <string name="lib_empty_body">Add titles from a details page to find them here.</string>
+    <string name="lib_empty_action">Explore now</string>
+    <string name="lib_no_match_title">Nothing in your library matches</string>
+    <string name="lib_no_match_body">Try another title or author name.</string>
+    <string name="lib_chapters">%1$d chapters</string>
+    <string name="lib_count">%1$d titles</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">ابحث عن مانجا أو مؤلف</string>
+    <string name="search_back">رجوع</string>
+    <string name="search_clear_query">مسح النص</string>
+    <string name="search_recent">عمليات البحث الأخيرة</string>
+    <string name="search_clear_recent">مسح</string>
+    <string name="search_idle_title">ابحث في كل الأعمال</string>
+    <string name="search_idle_body">اكتب جزءاً من العنوان أو اسم المؤلف.</string>
+    <string name="search_no_results_title">لا نتائج لـ «%1$s»</string>
+    <string name="search_no_results_body">جرّب كلمة أقصر أو اسماً آخر.</string>
+</resources>

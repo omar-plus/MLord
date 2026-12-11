@@ -1,0 +1,1347 @@
+Fetching distribution.
+Downloading https://services.gradle.org/distributions/gradle-9.6.0-bin.zip
+.............10%.............20%..............30%.............40%..............50%.............60%.............70%..............80%.............90%..............100%
+
+Welcome to Gradle 9.6.0!
+
+Here are the highlights of this release:
+ - Improved Configuration Cache hit rates
+ - Additional CLI rendering options
+ - Important project hierarchy lookup deprecations
+
+For more details see https://docs.gradle.org/9.6.0/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.6.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+WARNING: The option setting 'android.builtInKotlin=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
+WARNING: The option setting 'android.newDsl=false' is deprecated.
+The current default is 'true'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+Add android.sync.suppressAgpWarnings=UNSUPPORTED_PROJECT_OPTION_USE to the gradle.properties file to suppress this warning.
+WARNING: API 'applicationVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling applicationVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+Add android.sync.suppressAgpWarnings=DEPRECATED_DSL to the gradle.properties file to suppress this warning.
+WARNING: API 'testVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling testVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+Add android.sync.suppressAgpWarnings=DEPRECATED_DSL to the gradle.properties file to suppress this warning.
+WARNING: API 'unitTestVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling unitTestVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+Add android.sync.suppressAgpWarnings=DEPRECATED_DSL to the gradle.properties file to suppress this warning.
+w: file:///home/runner/work/MLord/MLord/app/build.gradle.kts:11:1: 'fun Project.android(configure: Action<BaseAppModuleExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.ApplicationExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':app' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :data
+WARNING: API 'libraryVariants' is obsolete and has been replaced with 'AndroidComponentsExtension'.
+It will be removed in version 10.0 of the Android Gradle plugin.
+The legacy variant API is disabled by default in AGP 9.0, but can be re-enabled by adding 
+    android.newDsl=false
+to this project's gradle.properties file.
+For more information, see http://developer.android.com/build/r/new-dsl.
+
+To determine what is calling libraryVariants, use -Pandroid.debug.obsoleteApi=true on the command line to display more information.
+Add android.sync.suppressAgpWarnings=DEPRECATED_DSL to the gradle.properties file to suppress this warning.
+w: file:///home/runner/work/MLord/MLord/data/build.gradle.kts:11:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':data' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :core:common
+w: file:///home/runner/work/MLord/MLord/core/common/build.gradle.kts:8:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':core:common' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :core:designsystem
+w: file:///home/runner/work/MLord/MLord/core/designsystem/build.gradle.kts:9:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':core:designsystem' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :feature:details
+w: file:///home/runner/work/MLord/MLord/feature/details/build.gradle.kts:11:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':feature:details' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :feature:feed
+w: file:///home/runner/work/MLord/MLord/feature/feed/build.gradle.kts:11:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':feature:feed' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :feature:history
+w: file:///home/runner/work/MLord/MLord/feature/history/build.gradle.kts:11:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':feature:history' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :feature:library
+w: file:///home/runner/work/MLord/MLord/feature/library/build.gradle.kts:11:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':feature:library' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :feature:search
+w: file:///home/runner/work/MLord/MLord/feature/search/build.gradle.kts:11:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':feature:search' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Configure project :feature:settings
+w: file:///home/runner/work/MLord/MLord/feature/settings/build.gradle.kts:11:1: 'fun Project.android(configure: Action<LibraryExtension>): Unit' is deprecated. Replaced by com.android.build.api.dsl.LibraryExtension.
+This class is not used for the public extensions in AGP when android.newDsl=true, which is the default in AGP 9.0, and will be removed in AGP 10.0.
+w: ⚠️ Deprecated 'org.jetbrains.kotlin.android' plugin usage
+The 'org.jetbrains.kotlin.android' plugin in project ':feature:settings' is no longer required for Kotlin support since AGP 9.0.
+Solution: Remove both `android.builtInKotlin=true` and `android.newDsl=false` from `gradle.properties`, then migrate to built-in Kotlin.
+See https://kotl.in/gradle/agp-built-in-kotlin for more details.
+
+
+> Task :data:preBuild UP-TO-DATE
+> Task :domain:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:common:preBuild UP-TO-DATE
+> Task :core:common:preDebugBuild UP-TO-DATE
+> Task :data:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig
+> Task :core:common:processDebugNavigationResources
+> Task :core:designsystem:preBuild UP-TO-DATE
+> Task :core:designsystem:preDebugBuild UP-TO-DATE
+> Task :data:processDebugNavigationResources
+> Task :feature:details:preBuild UP-TO-DATE
+> Task :feature:details:preDebugBuild UP-TO-DATE
+> Task :feature:details:processDebugNavigationResources
+> Task :feature:feed:preBuild UP-TO-DATE
+> Task :feature:feed:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources
+> Task :core:designsystem:processDebugNavigationResources
+> Task :feature:history:preBuild UP-TO-DATE
+> Task :feature:history:preDebugBuild UP-TO-DATE
+> Task :feature:feed:processDebugNavigationResources
+> Task :feature:library:preBuild UP-TO-DATE
+> Task :feature:library:preDebugBuild UP-TO-DATE
+> Task :feature:history:processDebugNavigationResources
+> Task :feature:search:preBuild UP-TO-DATE
+> Task :feature:search:preDebugBuild UP-TO-DATE
+> Task :feature:search:processDebugNavigationResources
+> Task :feature:settings:preBuild UP-TO-DATE
+> Task :feature:settings:preDebugBuild UP-TO-DATE
+> Task :feature:library:processDebugNavigationResources
+> Task :feature:settings:processDebugNavigationResources
+> Task :core:common:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :data:generateDebugResources
+> Task :core:common:generateDebugResources FROM-CACHE
+> Task :data:packageDebugResources
+> Task :core:common:packageDebugResources
+> Task :app:packageDebugResources
+> Task :data:parseDebugLocalResources
+> Task :core:common:parseDebugLocalResources
+> Task :data:generateDebugRFile
+> Task :data:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:common:generateDebugRFile
+> Task :data:javaPreCompileDebug
+> Task :core:designsystem:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:designsystem:generateDebugResources
+> Task :core:designsystem:packageDebugResources
+> Task :core:designsystem:parseDebugLocalResources
+> Task :core:designsystem:generateDebugRFile
+> Task :core:designsystem:javaPreCompileDebug
+> Task :feature:details:generateDebugResources
+> Task :feature:details:packageDebugResources
+> Task :feature:details:parseDebugLocalResources
+> Task :feature:details:generateDebugRFile
+> Task :feature:details:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:details:javaPreCompileDebug FROM-CACHE
+> Task :feature:feed:generateDebugResources
+> Task :feature:feed:packageDebugResources
+> Task :feature:feed:parseDebugLocalResources
+> Task :feature:feed:generateDebugRFile
+> Task :feature:feed:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:feed:javaPreCompileDebug FROM-CACHE
+> Task :feature:history:generateDebugResources
+> Task :feature:history:packageDebugResources
+> Task :feature:history:parseDebugLocalResources
+> Task :feature:history:generateDebugRFile
+> Task :feature:history:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:history:javaPreCompileDebug FROM-CACHE
+> Task :feature:library:generateDebugResources
+> Task :feature:library:packageDebugResources
+> Task :feature:library:parseDebugLocalResources
+> Task :feature:library:generateDebugRFile
+> Task :feature:library:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:library:javaPreCompileDebug FROM-CACHE
+> Task :feature:search:generateDebugResources
+> Task :feature:search:packageDebugResources
+> Task :feature:search:parseDebugLocalResources
+> Task :feature:search:generateDebugRFile
+> Task :feature:search:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:search:javaPreCompileDebug FROM-CACHE
+> Task :feature:settings:generateDebugResources
+> Task :feature:settings:packageDebugResources
+> Task :feature:settings:parseDebugLocalResources
+> Task :feature:settings:generateDebugRFile
+> Task :feature:settings:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature:settings:javaPreCompileDebug FROM-CACHE
+> Task :data:writeDebugAarMetadata
+> Task :core:designsystem:writeDebugAarMetadata
+> Task :feature:details:writeDebugAarMetadata
+> Task :feature:feed:writeDebugAarMetadata
+> Task :feature:history:writeDebugAarMetadata
+> Task :feature:library:writeDebugAarMetadata
+> Task :feature:search:writeDebugAarMetadata
+> Task :feature:settings:writeDebugAarMetadata
+> Task :data:extractDeepLinksDebug
+> Task :data:processDebugManifest
+> Task :core:designsystem:extractDeepLinksDebug FROM-CACHE
+> Task :core:designsystem:processDebugManifest
+> Task :feature:details:extractDeepLinksDebug FROM-CACHE
+> Task :feature:details:processDebugManifest
+> Task :feature:feed:extractDeepLinksDebug FROM-CACHE
+> Task :feature:feed:processDebugManifest
+> Task :feature:history:extractDeepLinksDebug FROM-CACHE
+> Task :feature:history:processDebugManifest
+> Task :feature:library:extractDeepLinksDebug FROM-CACHE
+> Task :feature:library:processDebugManifest
+> Task :feature:search:extractDeepLinksDebug FROM-CACHE
+> Task :feature:search:processDebugManifest
+> Task :feature:settings:extractDeepLinksDebug FROM-CACHE
+> Task :feature:settings:processDebugManifest
+> Task :data:mapDebugSourceSetPaths
+> Task :data:compileDebugLibraryResources
+> Task :core:designsystem:mapDebugSourceSetPaths
+> Task :core:designsystem:compileDebugLibraryResources
+> Task :feature:details:mapDebugSourceSetPaths
+> Task :feature:details:compileDebugLibraryResources
+> Task :feature:feed:mapDebugSourceSetPaths
+> Task :feature:feed:compileDebugLibraryResources
+> Task :feature:history:mapDebugSourceSetPaths
+> Task :feature:history:compileDebugLibraryResources
+> Task :feature:library:mapDebugSourceSetPaths
+> Task :feature:library:compileDebugLibraryResources
+> Task :feature:search:mapDebugSourceSetPaths
+> Task :feature:search:compileDebugLibraryResources
+> Task :feature:settings:mapDebugSourceSetPaths
+> Task :feature:settings:compileDebugLibraryResources
+> Task :data:preDebugUnitTestBuild UP-TO-DATE
+> Task :data:generateDebugUnitTestStubRFile
+> Task :domain:processResources NO-SOURCE
+> Task :core:common:javaPreCompileDebug FROM-CACHE
+> Task :core:common:writeDebugAarMetadata
+> Task :core:common:extractDeepLinksDebug FROM-CACHE
+> Task :core:common:processDebugManifest
+> Task :core:common:mapDebugSourceSetPaths
+> Task :core:common:compileDebugLibraryResources FROM-CACHE
+> Task :data:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core:common:preDebugUnitTestBuild UP-TO-DATE
+> Task :core:common:generateDebugUnitTestStubRFile
+> Task :core:common:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core:designsystem:preDebugUnitTestBuild UP-TO-DATE
+> Task :core:common:compileDebugKotlin
+> Task :core:common:compileDebugJavaWithJavac NO-SOURCE
+> Task :core:common:bundleLibCompileToJarDebug
+> Task :core:common:bundleLibRuntimeToJarDebug
+> Task :core:common:compressDebugJavaRes
+> Task :domain:compileKotlin
+> Task :core:common:compileDebugUnitTestKotlin NO-SOURCE
+> Task :domain:compileJava NO-SOURCE
+> Task :domain:classes UP-TO-DATE
+> Task :core:common:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core:common:compressDebugUnitTestJavaRes NO-SOURCE
+> Task :core:common:extractDebugUnitTestJavaRes
+> Task :core:common:testDebugUnitTest NO-SOURCE
+> Task :feature:details:preDebugUnitTestBuild UP-TO-DATE
+> Task :domain:jar
+> Task :data:kaptGenerateStubsDebugKotlin
+> Task :data:kaptDebugKotlin
+> Task :core:designsystem:generateDebugUnitTestStubRFile
+> Task :feature:details:generateDebugUnitTestStubRFile
+> Task :feature:details:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:feed:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:processDebugNavigationResources
+> Task :feature:feed:generateDebugUnitTestStubRFile
+> Task :app:parseDebugLocalResources
+> Task :app:javaPreCompileDebug FROM-CACHE
+> Task :feature:feed:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:history:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:generateDebugRFile
+> Task :feature:history:generateDebugUnitTestStubRFile
+> Task :feature:history:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:library:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:library:generateDebugUnitTestStubRFile
+> Task :feature:library:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:search:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature:search:generateDebugUnitTestStubRFile
+> Task :feature:search:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:settings:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :feature:settings:generateDebugUnitTestStubRFile
+> Task :app:compileDebugNavigationResources
+> Task :feature:settings:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :data:checkDebugAarMetadata
+> Task :data:extractDeepLinksForAarDebug
+> Task :data:generateDebugAssets UP-TO-DATE
+> Task :data:mergeDebugAssets
+> Task :data:prepareDebugArtProfile
+> Task :data:prepareLintJarForPublish
+> Task :core:common:checkDebugAarMetadata
+> Task :data:compileDebugKotlin
+> Task :app:mergeDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :feature:history:checkDebugAarMetadata
+> Task :feature:history:extractDeepLinksForAarDebug FROM-CACHE
+> Task :feature:history:generateDebugAssets UP-TO-DATE
+> Task :feature:history:mergeDebugAssets
+> Task :feature:history:prepareDebugArtProfile
+> Task :feature:history:prepareLintJarForPublish
+> Task :feature:library:checkDebugAarMetadata
+> Task :feature:library:extractDeepLinksForAarDebug FROM-CACHE
+> Task :feature:library:generateDebugAssets UP-TO-DATE
+> Task :feature:library:mergeDebugAssets
+> Task :feature:library:prepareDebugArtProfile
+> Task :feature:library:prepareLintJarForPublish
+> Task :feature:feed:checkDebugAarMetadata
+> Task :feature:feed:extractDeepLinksForAarDebug FROM-CACHE
+> Task :feature:feed:generateDebugAssets UP-TO-DATE
+> Task :feature:feed:mergeDebugAssets
+> Task :feature:feed:prepareDebugArtProfile
+> Task :feature:feed:prepareLintJarForPublish
+> Task :feature:settings:checkDebugAarMetadata
+> Task :feature:settings:extractDeepLinksForAarDebug FROM-CACHE
+> Task :feature:settings:generateDebugAssets UP-TO-DATE
+> Task :feature:settings:mergeDebugAssets
+> Task :feature:settings:prepareDebugArtProfile
+> Task :feature:settings:prepareLintJarForPublish
+> Task :feature:details:checkDebugAarMetadata
+> Task :feature:details:extractDeepLinksForAarDebug FROM-CACHE
+> Task :feature:details:generateDebugAssets UP-TO-DATE
+> Task :feature:details:mergeDebugAssets
+> Task :feature:details:prepareDebugArtProfile
+> Task :feature:details:prepareLintJarForPublish
+> Task :feature:search:checkDebugAarMetadata
+> Task :feature:search:extractDeepLinksForAarDebug FROM-CACHE
+> Task :feature:search:generateDebugAssets UP-TO-DATE
+> Task :feature:search:mergeDebugAssets
+> Task :feature:search:prepareDebugArtProfile
+> Task :feature:search:prepareLintJarForPublish
+> Task :core:designsystem:javaPreCompileDebugUnitTest FROM-CACHE
+> Task :core:designsystem:checkDebugAarMetadata
+> Task :core:designsystem:extractDeepLinksForAarDebug FROM-CACHE
+> Task :core:designsystem:generateDebugAssets UP-TO-DATE
+> Task :core:designsystem:mergeDebugAssets
+> Task :core:designsystem:prepareDebugArtProfile
+> Task :core:designsystem:prepareLintJarForPublish
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :core:designsystem:writeDebugLintModelMetadata
+> Task :feature:details:writeDebugLintModelMetadata
+> Task :feature:feed:writeDebugLintModelMetadata
+> Task :feature:history:writeDebugLintModelMetadata
+> Task :feature:library:writeDebugLintModelMetadata
+> Task :feature:search:writeDebugLintModelMetadata
+> Task :feature:settings:writeDebugLintModelMetadata
+> Task :app:extractProguardFiles
+> Task :core:designsystem:extractProguardFiles
+> Task :feature:details:extractProguardFiles
+> Task :feature:feed:extractProguardFiles
+> Task :feature:history:extractProguardFiles
+> Task :feature:library:extractProguardFiles
+> Task :feature:search:extractProguardFiles
+> Task :feature:settings:extractProguardFiles
+> Task :core:designsystem:preDebugAndroidTestBuild UP-TO-DATE
+> Task :feature:details:preDebugAndroidTestBuild UP-TO-DATE
+> Task :feature:feed:preDebugAndroidTestBuild UP-TO-DATE
+> Task :feature:history:preDebugAndroidTestBuild UP-TO-DATE
+> Task :feature:library:preDebugAndroidTestBuild UP-TO-DATE
+> Task :feature:search:preDebugAndroidTestBuild UP-TO-DATE
+> Task :feature:settings:preDebugAndroidTestBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :core:common:extractDebugAnnotations
+> Task :core:common:extractDeepLinksForAarDebug FROM-CACHE
+> Task :core:common:generateDebugAssets UP-TO-DATE
+> Task :core:common:mergeDebugAssets
+> Task :core:common:mergeDebugGeneratedProguardFiles
+> Task :core:common:mergeDebugConsumerProguardFiles
+> Task :core:common:prepareDebugArtProfile
+> Task :core:common:prepareLintJarForPublish
+> Task :core:common:mergeDebugJavaResource
+> Task :core:common:syncDebugLibJars
+> Task :core:common:bundleDebugLocalLintAar
+> Task :core:common:createFullJarDebug
+> Task :core:common:writeDebugLintModelMetadata
+> Task :core:common:extractProguardFiles
+> Task :core:common:generateDebugLintModel
+> Task :app:generateDebugGlobalSynthetics
+> Task :core:common:preDebugAndroidTestBuild UP-TO-DATE
+> Task :core:common:generateDebugAndroidTestLintModel
+> Task :core:common:generateDebugUnitTestLintModel
+> Task :core:designsystem:compileDebugKotlin
+> Task :core:designsystem:compileDebugJavaWithJavac NO-SOURCE
+> Task :core:designsystem:bundleLibCompileToJarDebug
+> Task :core:designsystem:bundleLibRuntimeToJarDebug
+> Task :data:compileDebugJavaWithJavac
+> Task :data:transformDebugClassesWithAsm
+> Task :data:bundleLibCompileToJarDebug
+> Task :feature:details:kaptGenerateStubsDebugKotlin
+> Task :feature:feed:kaptGenerateStubsDebugKotlin
+> Task :core:common:lintAnalyzeDebugAndroidTest
+> Task :feature:history:kaptGenerateStubsDebugKotlin
+> Task :feature:feed:kaptDebugKotlin
+> Task :feature:details:kaptDebugKotlin
+> Task :feature:history:kaptDebugKotlin
+
+> Task :feature:feed:compileDebugKotlin
+w: file:///home/runner/work/MLord/MLord/feature/feed/src/main/kotlin/com/mlord/feature/feed/FeedScreen.kt:57:32 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+
+> Task :feature:details:compileDebugKotlin
+w: file:///home/runner/work/MLord/MLord/feature/details/src/main/kotlin/com/mlord/feature/details/DetailsScreen.kt:78:35 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+
+> Task :feature:history:compileDebugKotlin
+w: file:///home/runner/work/MLord/MLord/feature/history/src/main/kotlin/com/mlord/feature/history/HistoryScreen.kt:73:35 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+w: file:///home/runner/work/MLord/MLord/feature/history/src/main/kotlin/com/mlord/feature/history/HistoryScreen.kt:344:24 'fun rememberSwipeToDismissBoxState(initialValue: SwipeToDismissBoxValue = ..., confirmValueChange: (SwipeToDismissBoxValue) -> Boolean = ..., positionalThreshold: (Float) -> Float = ...): SwipeToDismissBoxState' is deprecated. confirmValueChange is deprecated without replacement. Rather than relying on a callback to veto state changes, the anchor set should not include disallowed anchors. See androidx.compose.foundation.samples.AnchoredDraggableDynamicAnchorsSample for an example of using dynamic anchors over confirmValueChange.
+
+> Task :core:common:lintAnalyzeDebug
+> Task :feature:library:kaptGenerateStubsDebugKotlin
+> Task :feature:library:kaptDebugKotlin
+
+> Task :feature:library:compileDebugKotlin
+w: file:///home/runner/work/MLord/MLord/feature/library/src/main/kotlin/com/mlord/feature/library/LibraryScreen.kt:62:35 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+w: file:///home/runner/work/MLord/MLord/feature/library/src/main/kotlin/com/mlord/feature/library/LibraryScreen.kt:114:50 'val Icons.Outlined.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Sort.
+w: file:///home/runner/work/MLord/MLord/feature/library/src/main/kotlin/com/mlord/feature/library/LibraryScreen.kt:122:40 'val Icons.Outlined.ViewList: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.ViewList.
+
+> Task :feature:history:compileDebugJavaWithJavac
+> Task :feature:details:compileDebugJavaWithJavac
+> Task :feature:feed:compileDebugJavaWithJavac
+> Task :feature:library:compileDebugJavaWithJavac
+> Task :feature:feed:transformDebugClassesWithAsm
+> Task :feature:history:transformDebugClassesWithAsm
+> Task :feature:feed:bundleLibCompileToJarDebug
+> Task :feature:details:transformDebugClassesWithAsm
+> Task :feature:history:bundleLibCompileToJarDebug
+> Task :feature:details:bundleLibCompileToJarDebug
+> Task :feature:library:transformDebugClassesWithAsm
+> Task :feature:library:bundleLibCompileToJarDebug
+> Task :data:bundleLibRuntimeToJarDebug
+> Task :feature:history:bundleLibRuntimeToJarDebug
+> Task :feature:library:bundleLibRuntimeToJarDebug
+> Task :feature:feed:bundleLibRuntimeToJarDebug
+> Task :feature:details:bundleLibRuntimeToJarDebug
+> Task :data:compressDebugJavaRes
+> Task :core:designsystem:compressDebugJavaRes
+> Task :feature:details:compressDebugJavaRes
+> Task :feature:feed:compressDebugJavaRes
+> Task :feature:history:compressDebugJavaRes
+> Task :feature:library:compressDebugJavaRes
+> Task :core:designsystem:compileDebugUnitTestKotlin NO-SOURCE
+> Task :core:designsystem:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core:designsystem:compressDebugUnitTestJavaRes NO-SOURCE
+> Task :core:designsystem:extractDebugUnitTestJavaRes
+> Task :core:designsystem:testDebugUnitTest NO-SOURCE
+> Task :feature:details:kaptGenerateStubsDebugUnitTestKotlin
+> Task :feature:search:kaptGenerateStubsDebugKotlin
+> Task :data:kaptGenerateStubsDebugUnitTestKotlin
+> Task :feature:settings:kaptGenerateStubsDebugKotlin
+
+> Task :data:kaptDebugUnitTestKotlin
+warning: The following options were not recognized by any processor: '[dagger.fastInit, dagger.hilt.android.internal.disableAndroidSuperclassValidation, dagger.hilt.android.internal.projectType, dagger.hilt.internal.useAggregatingRootProcessor, kapt.kotlin.generated]'
+
+> Task :feature:details:kaptDebugUnitTestKotlin
+warning: The following options were not recognized by any processor: '[dagger.fastInit, dagger.hilt.android.internal.disableAndroidSuperclassValidation, dagger.hilt.android.internal.projectType, dagger.hilt.internal.useAggregatingRootProcessor, kapt.kotlin.generated]'
+
+> Task :feature:search:kaptDebugKotlin
+> Task :data:compileDebugUnitTestKotlin
+> Task :data:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :data:compressDebugUnitTestJavaRes
+> Task :data:extractDebugUnitTestJavaRes
+> Task :data:hiltCollectClassesDebugUnitTest
+> Task :feature:details:compileDebugUnitTestKotlin
+> Task :feature:details:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature:details:compressDebugUnitTestJavaRes
+> Task :feature:details:extractDebugUnitTestJavaRes
+> Task :feature:details:hiltCollectClassesDebugUnitTest
+> Task :feature:settings:kaptDebugKotlin
+> Task :data:hiltAggregateDepsDebugUnitTest
+> Task :data:hiltJavaCompileDebugUnitTest NO-SOURCE
+> Task :data:transformDebugUnitTestClassesWithAsm
+
+> Task :feature:search:compileDebugKotlin
+w: file:///home/runner/work/MLord/MLord/feature/search/src/main/kotlin/com/mlord/feature/search/SearchScreen.kt:61:34 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+
+> Task :feature:details:hiltAggregateDepsDebugUnitTest
+> Task :feature:details:hiltJavaCompileDebugUnitTest NO-SOURCE
+> Task :feature:details:transformDebugUnitTestClassesWithAsm
+
+> Task :feature:settings:compileDebugKotlin
+w: file:///home/runner/work/MLord/MLord/feature/settings/src/main/kotlin/com/mlord/feature/settings/SettingsScreen.kt:74:36 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+
+> Task :feature:search:compileDebugJavaWithJavac
+> Task :feature:search:transformDebugClassesWithAsm
+> Task :feature:search:bundleLibCompileToJarDebug
+> Task :feature:search:bundleLibRuntimeToJarDebug
+> Task :feature:search:compressDebugJavaRes
+> Task :feature:settings:compileDebugJavaWithJavac
+> Task :feature:settings:transformDebugClassesWithAsm
+> Task :feature:settings:bundleLibCompileToJarDebug
+> Task :feature:feed:kaptGenerateStubsDebugUnitTestKotlin
+> Task :feature:settings:bundleLibRuntimeToJarDebug
+> Task :feature:settings:compressDebugJavaRes
+
+> Task :feature:feed:kaptDebugUnitTestKotlin
+warning: The following options were not recognized by any processor: '[dagger.fastInit, dagger.hilt.android.internal.disableAndroidSuperclassValidation, dagger.hilt.android.internal.projectType, dagger.hilt.internal.useAggregatingRootProcessor, kapt.kotlin.generated]'
+
+> Task :feature:feed:compileDebugUnitTestKotlin
+> Task :feature:feed:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature:feed:compressDebugUnitTestJavaRes
+> Task :feature:feed:extractDebugUnitTestJavaRes
+> Task :feature:feed:hiltCollectClassesDebugUnitTest
+> Task :feature:feed:hiltAggregateDepsDebugUnitTest
+> Task :feature:feed:hiltJavaCompileDebugUnitTest NO-SOURCE
+> Task :feature:details:testDebugUnitTest
+> Task :feature:feed:transformDebugUnitTestClassesWithAsm
+> Task :data:testDebugUnitTest
+> Task :feature:library:kaptGenerateStubsDebugUnitTestKotlin
+> Task :feature:history:kaptGenerateStubsDebugUnitTestKotlin
+> Task :feature:feed:testDebugUnitTest
+> Task :app:kaptGenerateStubsDebugKotlin
+
+> Task :feature:library:kaptDebugUnitTestKotlin
+warning: The following options were not recognized by any processor: '[dagger.fastInit, dagger.hilt.android.internal.disableAndroidSuperclassValidation, dagger.hilt.android.internal.projectType, dagger.hilt.internal.useAggregatingRootProcessor, kapt.kotlin.generated]'
+
+> Task :feature:history:kaptDebugUnitTestKotlin
+warning: The following options were not recognized by any processor: '[dagger.fastInit, dagger.hilt.android.internal.disableAndroidSuperclassValidation, dagger.hilt.android.internal.projectType, dagger.hilt.internal.useAggregatingRootProcessor, kapt.kotlin.generated]'
+
+> Task :feature:search:kaptGenerateStubsDebugUnitTestKotlin
+> Task :feature:history:compileDebugUnitTestKotlin
+> Task :feature:history:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature:library:compileDebugUnitTestKotlin
+> Task :feature:library:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature:history:compressDebugUnitTestJavaRes
+> Task :feature:library:compressDebugUnitTestJavaRes
+> Task :feature:library:extractDebugUnitTestJavaRes
+> Task :feature:library:hiltCollectClassesDebugUnitTest
+> Task :feature:history:extractDebugUnitTestJavaRes
+> Task :feature:history:hiltCollectClassesDebugUnitTest
+> Task :feature:history:hiltAggregateDepsDebugUnitTest
+
+> Task :feature:search:kaptDebugUnitTestKotlin
+warning: The following options were not recognized by any processor: '[dagger.fastInit, dagger.hilt.android.internal.disableAndroidSuperclassValidation, dagger.hilt.android.internal.projectType, dagger.hilt.internal.useAggregatingRootProcessor, kapt.kotlin.generated]'
+
+> Task :feature:history:hiltJavaCompileDebugUnitTest NO-SOURCE
+> Task :feature:library:hiltAggregateDepsDebugUnitTest
+> Task :feature:library:hiltJavaCompileDebugUnitTest NO-SOURCE
+> Task :feature:history:transformDebugUnitTestClassesWithAsm
+> Task :feature:library:transformDebugUnitTestClassesWithAsm
+> Task :app:kaptDebugKotlin
+> Task :feature:search:compileDebugUnitTestKotlin
+> Task :feature:search:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature:search:compressDebugUnitTestJavaRes
+> Task :feature:search:extractDebugUnitTestJavaRes
+> Task :feature:search:hiltCollectClassesDebugUnitTest
+> Task :feature:search:hiltAggregateDepsDebugUnitTest
+> Task :feature:search:hiltJavaCompileDebugUnitTest NO-SOURCE
+> Task :feature:search:transformDebugUnitTestClassesWithAsm
+> Task :feature:library:testDebugUnitTest
+> Task :feature:history:testDebugUnitTest
+> Task :core:designsystem:extractDebugAnnotations
+> Task :core:designsystem:mergeDebugGeneratedProguardFiles
+> Task :core:designsystem:mergeDebugConsumerProguardFiles
+> Task :core:designsystem:mergeDebugJavaResource
+> Task :core:designsystem:syncDebugLibJars
+> Task :core:designsystem:bundleDebugLocalLintAar
+> Task :data:extractDebugAnnotations
+> Task :data:mergeDebugGeneratedProguardFiles
+> Task :data:mergeDebugConsumerProguardFiles
+> Task :data:mergeDebugJavaResource
+> Task :data:syncDebugLibJars
+> Task :data:bundleDebugLocalLintAar
+> Task :feature:history:extractDebugAnnotations
+> Task :feature:history:mergeDebugGeneratedProguardFiles
+> Task :feature:history:mergeDebugConsumerProguardFiles
+> Task :feature:history:mergeDebugJavaResource
+> Task :feature:history:syncDebugLibJars
+> Task :feature:history:bundleDebugLocalLintAar
+> Task :feature:library:extractDebugAnnotations
+> Task :feature:library:mergeDebugGeneratedProguardFiles
+> Task :feature:library:mergeDebugConsumerProguardFiles
+> Task :feature:library:mergeDebugJavaResource
+> Task :feature:library:syncDebugLibJars
+> Task :feature:library:bundleDebugLocalLintAar
+> Task :feature:feed:extractDebugAnnotations
+> Task :feature:feed:mergeDebugGeneratedProguardFiles
+> Task :feature:feed:mergeDebugConsumerProguardFiles
+> Task :feature:feed:mergeDebugJavaResource
+> Task :feature:feed:syncDebugLibJars
+> Task :feature:feed:bundleDebugLocalLintAar
+> Task :feature:settings:extractDebugAnnotations
+> Task :feature:settings:mergeDebugGeneratedProguardFiles
+> Task :feature:settings:mergeDebugConsumerProguardFiles
+> Task :feature:settings:mergeDebugJavaResource
+> Task :feature:settings:syncDebugLibJars
+> Task :feature:settings:bundleDebugLocalLintAar
+> Task :feature:details:extractDebugAnnotations
+> Task :feature:details:mergeDebugGeneratedProguardFiles
+> Task :feature:details:mergeDebugConsumerProguardFiles
+> Task :feature:details:mergeDebugJavaResource
+> Task :feature:details:syncDebugLibJars
+> Task :feature:details:bundleDebugLocalLintAar
+> Task :data:createFullJarDebug
+> Task :data:writeDebugLintModelMetadata
+> Task :core:designsystem:createFullJarDebug
+> Task :feature:details:createFullJarDebug
+> Task :feature:feed:createFullJarDebug
+> Task :feature:settings:kaptGenerateStubsDebugUnitTestKotlin
+> Task :feature:history:createFullJarDebug
+> Task :feature:library:createFullJarDebug
+> Task :data:extractProguardFiles
+> Task :feature:search:testDebugUnitTest
+> Task :feature:search:extractDebugAnnotations
+> Task :feature:search:mergeDebugGeneratedProguardFiles
+> Task :feature:search:mergeDebugConsumerProguardFiles
+> Task :feature:search:mergeDebugJavaResource
+> Task :feature:search:syncDebugLibJars
+> Task :feature:search:bundleDebugLocalLintAar
+> Task :feature:search:createFullJarDebug
+> Task :feature:settings:createFullJarDebug
+> Task :data:generateDebugLintModel
+
+> Task :feature:settings:kaptDebugUnitTestKotlin
+warning: The following options were not recognized by any processor: '[dagger.fastInit, dagger.hilt.android.internal.disableAndroidSuperclassValidation, dagger.hilt.android.internal.projectType, dagger.hilt.internal.useAggregatingRootProcessor, kapt.kotlin.generated]'
+
+> Task :app:compileDebugKotlin
+w: file:///home/runner/work/MLord/MLord/app/src/main/kotlin/com/mlord/app/MainActivity.kt:32:44 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+w: file:///home/runner/work/MLord/MLord/app/src/main/kotlin/com/mlord/app/ui/PlaceholderScreens.kt:90:39 'val Icons.Outlined.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.MenuBook.
+
+> Task :feature:settings:compileDebugUnitTestKotlin
+> Task :feature:settings:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature:settings:compressDebugUnitTestJavaRes
+> Task :feature:settings:extractDebugUnitTestJavaRes
+> Task :feature:settings:hiltCollectClassesDebugUnitTest
+> Task :feature:settings:hiltAggregateDepsDebugUnitTest
+> Task :feature:settings:hiltJavaCompileDebugUnitTest NO-SOURCE
+> Task :feature:settings:transformDebugUnitTestClassesWithAsm
+> Task :app:compileDebugJavaWithJavac
+> Task :app:hiltCollectClassesDebug
+> Task :feature:settings:testDebugUnitTest
+> Task :data:preDebugAndroidTestBuild UP-TO-DATE
+> Task :data:generateDebugAndroidTestLintModel
+> Task :data:generateDebugUnitTestLintModel
+> Task :app:compressDebugJavaRes
+> Task :app:hiltAggregateDepsDebug
+> Task :data:lintAnalyzeDebugAndroidTest
+> Task :core:designsystem:generateDebugLintModel
+> Task :feature:details:generateDebugLintModel
+> Task :feature:feed:generateDebugLintModel
+> Task :feature:history:generateDebugLintModel
+> Task :feature:library:generateDebugLintModel
+> Task :feature:search:generateDebugLintModel
+> Task :feature:settings:generateDebugLintModel
+> Task :data:lintAnalyzeDebugUnitTest
+> Task :core:common:lintAnalyzeDebugUnitTest
+> Task :core:designsystem:generateDebugAndroidTestLintModel
+> Task :core:designsystem:generateDebugUnitTestLintModel
+> Task :core:designsystem:lintAnalyzeDebugAndroidTest
+> Task :core:designsystem:lintAnalyzeDebugUnitTest
+> Task :feature:details:generateDebugAndroidTestLintModel
+> Task :feature:details:generateDebugUnitTestLintModel
+> Task :feature:details:lintAnalyzeDebugAndroidTest
+> Task :app:hiltJavaCompileDebug
+> Task :app:transformDebugClassesWithAsm
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:kaptGenerateStubsDebugUnitTestKotlin
+> Task :app:kaptDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestKotlin NO-SOURCE
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:compressDebugUnitTestJavaRes NO-SOURCE
+> Task :app:extractDebugUnitTestJavaRes
+> Task :app:hiltCollectClassesDebugUnitTest
+> Task :feature:details:lintAnalyzeDebugUnitTest
+> Task :app:hiltAggregateDepsDebugUnitTest
+> Task :feature:feed:generateDebugAndroidTestLintModel
+> Task :feature:feed:generateDebugUnitTestLintModel
+> Task :app:generateDebugAndroidTestLintModel
+> Task :app:hiltJavaCompileDebugUnitTest NO-SOURCE
+> Task :app:transformDebugUnitTestClassesWithAsm
+> Task :app:testDebugUnitTest NO-SOURCE
+> Task :feature:feed:lintAnalyzeDebugAndroidTest
+> Task :app:generateDebugLintReportModel
+> Task :app:generateDebugUnitTestLintModel
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :app:lintAnalyzeDebugUnitTest
+> Task :feature:history:generateDebugAndroidTestLintModel
+> Task :feature:history:generateDebugUnitTestLintModel
+> Task :feature:feed:lintAnalyzeDebugUnitTest
+> Task :feature:library:generateDebugAndroidTestLintModel
+> Task :feature:history:lintAnalyzeDebugAndroidTest
+> Task :feature:library:generateDebugUnitTestLintModel
+> Task :feature:library:lintAnalyzeDebugAndroidTest
+> Task :data:lintAnalyzeDebug
+> Task :feature:search:generateDebugAndroidTestLintModel
+> Task :feature:search:generateDebugUnitTestLintModel
+> Task :feature:library:lintAnalyzeDebugUnitTest
+> Task :feature:history:lintAnalyzeDebugUnitTest
+> Task :feature:search:lintAnalyzeDebugAndroidTest
+> Task :data:generateDebugLintReportModel
+> Task :feature:settings:generateDebugAndroidTestLintModel
+> Task :feature:settings:generateDebugUnitTestLintModel
+> Task :data:lintReportDebug
+> Task :feature:settings:lintAnalyzeDebugAndroidTest
+> Task :data:lintDebug
+> Task :core:common:generateDebugLintReportModel
+> Task :core:common:lintReportDebug
+> Task :core:common:lintDebug
+> Task :core:designsystem:generateDebugLintReportModel
+> Task :feature:details:generateDebugLintReportModel
+> Task :feature:feed:generateDebugLintReportModel
+> Task :feature:history:generateDebugLintReportModel
+> Task :feature:library:generateDebugLintReportModel
+> Task :feature:search:generateDebugLintReportModel
+> Task :feature:settings:generateDebugLintReportModel
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :feature:search:lintAnalyzeDebugUnitTest
+> Task :app:mergeDebugJavaResource
+> Task :data:bundleLibRuntimeToDirDebug
+> Task :feature:settings:lintAnalyzeDebugUnitTest
+> Task :feature:history:bundleLibRuntimeToDirDebug
+> Task :app:checkDebugDuplicateClasses
+> Task :app:desugarDebugFileDependencies
+> Task :feature:library:bundleLibRuntimeToDirDebug
+> Task :feature:feed:bundleLibRuntimeToDirDebug
+> Task :feature:settings:bundleLibRuntimeToDirDebug
+> Task :feature:details:bundleLibRuntimeToDirDebug
+> Task :feature:search:bundleLibRuntimeToDirDebug
+> Task :core:designsystem:bundleLibRuntimeToDirDebug
+> Task :core:common:bundleLibRuntimeToDirDebug
+> Task :data:mergeDebugJniLibFolders
+> Task :data:mergeDebugNativeLibs NO-SOURCE
+> Task :data:copyDebugJniLibsProjectOnly
+> Task :core:common:mergeDebugJniLibFolders
+> Task :core:common:mergeDebugNativeLibs NO-SOURCE
+> Task :core:common:copyDebugJniLibsProjectOnly
+> Task :core:designsystem:mergeDebugJniLibFolders
+> Task :core:designsystem:mergeDebugNativeLibs NO-SOURCE
+> Task :core:designsystem:copyDebugJniLibsProjectOnly
+> Task :feature:details:mergeDebugJniLibFolders
+> Task :feature:feed:mergeDebugJniLibFolders
+> Task :feature:details:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:feed:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:details:copyDebugJniLibsProjectOnly
+> Task :feature:feed:copyDebugJniLibsProjectOnly
+> Task :feature:history:mergeDebugJniLibFolders
+> Task :feature:library:mergeDebugJniLibFolders
+> Task :feature:library:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:history:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:library:copyDebugJniLibsProjectOnly
+> Task :feature:history:copyDebugJniLibsProjectOnly
+> Task :feature:search:mergeDebugJniLibFolders
+> Task :feature:settings:mergeDebugJniLibFolders
+> Task :feature:settings:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:search:mergeDebugNativeLibs NO-SOURCE
+> Task :feature:search:copyDebugJniLibsProjectOnly
+> Task :feature:settings:copyDebugJniLibsProjectOnly
+> Task :core:common:stripDebugDebugSymbols NO-SOURCE
+> Task :data:stripDebugDebugSymbols NO-SOURCE
+> Task :core:common:copyDebugJniLibsProjectAndLocalJars
+> Task :data:copyDebugJniLibsProjectAndLocalJars
+> Task :core:common:bundleDebugAar
+> Task :core:common:assembleDebug
+> Task :core:designsystem:stripDebugDebugSymbols NO-SOURCE
+> Task :data:bundleDebugAar
+> Task :data:assembleDebug
+> Task :feature:details:stripDebugDebugSymbols NO-SOURCE
+> Task :feature:details:copyDebugJniLibsProjectAndLocalJars
+> Task :core:designsystem:copyDebugJniLibsProjectAndLocalJars
+> Task :feature:details:bundleDebugAar
+> Task :feature:details:assembleDebug
+> Task :feature:feed:stripDebugDebugSymbols NO-SOURCE
+> Task :core:designsystem:bundleDebugAar
+> Task :core:designsystem:assembleDebug
+> Task :feature:history:stripDebugDebugSymbols NO-SOURCE
+> Task :feature:feed:copyDebugJniLibsProjectAndLocalJars
+> Task :feature:history:copyDebugJniLibsProjectAndLocalJars
+> Task :feature:feed:bundleDebugAar
+> Task :feature:feed:assembleDebug
+> Task :feature:library:stripDebugDebugSymbols NO-SOURCE
+> Task :feature:history:bundleDebugAar
+> Task :feature:history:assembleDebug
+> Task :feature:search:stripDebugDebugSymbols NO-SOURCE
+> Task :feature:search:copyDebugJniLibsProjectAndLocalJars
+> Task :feature:library:copyDebugJniLibsProjectAndLocalJars
+> Task :feature:search:bundleDebugAar
+> Task :feature:search:assembleDebug
+> Task :feature:library:bundleDebugAar
+> Task :feature:library:assembleDebug
+> Task :data:preReleaseBuild UP-TO-DATE
+> Task :feature:settings:stripDebugDebugSymbols NO-SOURCE
+> Task :feature:settings:copyDebugJniLibsProjectAndLocalJars
+> Task :data:mergeReleaseJniLibFolders
+> Task :data:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:settings:bundleDebugAar
+> Task :feature:settings:assembleDebug
+> Task :core:common:preReleaseBuild UP-TO-DATE
+> Task :data:copyReleaseJniLibsProjectOnly
+> Task :core:designsystem:preReleaseBuild UP-TO-DATE
+> Task :core:common:mergeReleaseJniLibFolders
+> Task :core:common:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:common:copyReleaseJniLibsProjectOnly
+> Task :feature:details:preReleaseBuild UP-TO-DATE
+> Task :core:designsystem:mergeReleaseJniLibFolders
+> Task :core:designsystem:mergeReleaseNativeLibs NO-SOURCE
+> Task :core:designsystem:copyReleaseJniLibsProjectOnly
+> Task :feature:feed:preReleaseBuild UP-TO-DATE
+> Task :feature:details:mergeReleaseJniLibFolders
+> Task :feature:details:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:details:copyReleaseJniLibsProjectOnly
+> Task :feature:history:preReleaseBuild UP-TO-DATE
+> Task :feature:feed:mergeReleaseJniLibFolders
+> Task :feature:feed:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:feed:copyReleaseJniLibsProjectOnly
+> Task :feature:library:preReleaseBuild UP-TO-DATE
+> Task :feature:history:mergeReleaseJniLibFolders
+> Task :feature:history:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:history:copyReleaseJniLibsProjectOnly
+> Task :feature:search:preReleaseBuild UP-TO-DATE
+> Task :feature:library:mergeReleaseJniLibFolders
+> Task :feature:library:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:library:copyReleaseJniLibsProjectOnly
+> Task :feature:settings:preReleaseBuild UP-TO-DATE
+> Task :feature:search:mergeReleaseJniLibFolders
+> Task :feature:search:mergeReleaseNativeLibs NO-SOURCE
+> Task :feature:search:copyReleaseJniLibsProjectOnly
+> Task :feature:settings:mergeReleaseJniLibFolders
+> Task :feature:settings:mergeReleaseNativeLibs NO-SOURCE
+> Task :data:generateReleaseResources FROM-CACHE
+> Task :data:packageReleaseResources
+> Task :data:processReleaseNavigationResources FROM-CACHE
+> Task :data:parseReleaseLocalResources FROM-CACHE
+> Task :data:generateReleaseRFile FROM-CACHE
+> Task :core:common:generateReleaseResources FROM-CACHE
+> Task :core:common:packageReleaseResources
+> Task :core:common:processReleaseNavigationResources FROM-CACHE
+> Task :core:common:parseReleaseLocalResources FROM-CACHE
+> Task :core:common:generateReleaseRFile FROM-CACHE
+> Task :feature:settings:copyReleaseJniLibsProjectOnly
+> Task :core:common:javaPreCompileRelease FROM-CACHE
+> Task :data:javaPreCompileRelease FROM-CACHE
+> Task :core:designsystem:generateReleaseResources FROM-CACHE
+> Task :core:common:compileReleaseKotlin
+> Task :core:common:compileReleaseJavaWithJavac NO-SOURCE
+> Task :core:designsystem:packageReleaseResources
+> Task :core:common:bundleLibCompileToJarRelease
+> Task :core:common:bundleLibRuntimeToJarRelease
+> Task :core:designsystem:processReleaseNavigationResources FROM-CACHE
+> Task :core:designsystem:parseReleaseLocalResources FROM-CACHE
+> Task :core:designsystem:generateReleaseRFile FROM-CACHE
+> Task :core:designsystem:compileReleaseKotlin
+> Task :core:designsystem:javaPreCompileRelease FROM-CACHE
+> Task :core:designsystem:compileReleaseJavaWithJavac NO-SOURCE
+> Task :core:designsystem:bundleLibCompileToJarRelease
+> Task :core:designsystem:lintAnalyzeDebug
+> Task :feature:history:generateReleaseResources FROM-CACHE
+> Task :core:designsystem:bundleLibRuntimeToJarRelease
+> Task :data:kaptGenerateStubsReleaseKotlin
+> Task :feature:feed:lintAnalyzeDebug
+> Task :app:mergeExtDexDebug
+> Task :feature:details:lintAnalyzeDebug
+> Task :feature:history:lintAnalyzeDebug
+> Task :feature:library:lintAnalyzeDebug
+> Task :feature:search:lintAnalyzeDebug
+
+> Task :core:designsystem:lintReportDebug
+Wrote HTML report to file:///home/runner/work/MLord/MLord/core/designsystem/build/reports/lint-results-debug.html
+Wrote SARIF report to file:///home/runner/work/MLord/MLord/core/designsystem/build/reports/lint-results-debug.sarif
+
+> Task :core:designsystem:lintDebug
+
+> Task :feature:details:lintReportDebug
+Wrote HTML report to file:///home/runner/work/MLord/MLord/feature/details/build/reports/lint-results-debug.html
+Wrote SARIF report to file:///home/runner/work/MLord/MLord/feature/details/build/reports/lint-results-debug.sarif
+
+> Task :feature:details:lintDebug
+> Task :feature:feed:lintReportDebug
+> Task :feature:feed:lintDebug
+
+> Task :feature:history:lintReportDebug
+Wrote HTML report to file:///home/runner/work/MLord/MLord/feature/history/build/reports/lint-results-debug.html
+Wrote SARIF report to file:///home/runner/work/MLord/MLord/feature/history/build/reports/lint-results-debug.sarif
+
+> Task :feature:history:lintDebug
+
+> Task :feature:library:lintReportDebug
+Wrote HTML report to file:///home/runner/work/MLord/MLord/feature/library/build/reports/lint-results-debug.html
+Wrote SARIF report to file:///home/runner/work/MLord/MLord/feature/library/build/reports/lint-results-debug.sarif
+
+> Task :feature:library:lintDebug
+> Task :feature:settings:lintAnalyzeDebug
+> Task :data:kaptReleaseKotlin
+> Task :feature:search:lintReportDebug
+> Task :feature:search:lintDebug
+> Task :feature:history:packageReleaseResources
+> Task :feature:history:processReleaseNavigationResources FROM-CACHE
+> Task :feature:history:parseReleaseLocalResources FROM-CACHE
+> Task :feature:history:generateReleaseRFile FROM-CACHE
+
+> Task :feature:settings:lintReportDebug
+Wrote HTML report to file:///home/runner/work/MLord/MLord/feature/settings/build/reports/lint-results-debug.html
+Wrote SARIF report to file:///home/runner/work/MLord/MLord/feature/settings/build/reports/lint-results-debug.sarif
+
+> Task :feature:settings:lintDebug
+> Task :feature:history:javaPreCompileRelease FROM-CACHE
+> Task :feature:library:generateReleaseResources FROM-CACHE
+> Task :feature:history:kaptGenerateStubsReleaseKotlin
+> Task :feature:library:packageReleaseResources
+> Task :feature:library:processReleaseNavigationResources FROM-CACHE
+> Task :feature:library:parseReleaseLocalResources FROM-CACHE
+> Task :feature:library:generateReleaseRFile FROM-CACHE
+> Task :data:compileReleaseKotlin
+> Task :data:compileReleaseJavaWithJavac
+> Task :data:transformReleaseClassesWithAsm
+> Task :data:mergeReleaseGeneratedProguardFiles
+> Task :feature:library:kaptGenerateStubsReleaseKotlin
+> Task :data:exportReleaseConsumerProguardFiles
+> Task :feature:history:kaptReleaseKotlin
+> Task :feature:feed:generateReleaseResources FROM-CACHE
+> Task :feature:feed:packageReleaseResources
+> Task :feature:library:javaPreCompileRelease FROM-CACHE
+> Task :feature:feed:processReleaseNavigationResources FROM-CACHE
+> Task :feature:feed:parseReleaseLocalResources FROM-CACHE
+> Task :feature:feed:generateReleaseRFile FROM-CACHE
+> Task :feature:library:kaptReleaseKotlin
+
+> Task :feature:history:compileReleaseKotlin
+w: file:///home/runner/work/MLord/MLord/feature/history/src/main/kotlin/com/mlord/feature/history/HistoryScreen.kt:73:35 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+w: file:///home/runner/work/MLord/MLord/feature/history/src/main/kotlin/com/mlord/feature/history/HistoryScreen.kt:344:24 'fun rememberSwipeToDismissBoxState(initialValue: SwipeToDismissBoxValue = ..., confirmValueChange: (SwipeToDismissBoxValue) -> Boolean = ..., positionalThreshold: (Float) -> Float = ...): SwipeToDismissBoxState' is deprecated. confirmValueChange is deprecated without replacement. Rather than relying on a callback to veto state changes, the anchor set should not include disallowed anchors. See androidx.compose.foundation.samples.AnchoredDraggableDynamicAnchorsSample for an example of using dynamic anchors over confirmValueChange.
+
+> Task :feature:history:compileReleaseJavaWithJavac
+> Task :feature:feed:kaptGenerateStubsReleaseKotlin
+> Task :feature:history:transformReleaseClassesWithAsm
+> Task :feature:history:mergeReleaseGeneratedProguardFiles
+
+> Task :feature:library:compileReleaseKotlin
+w: file:///home/runner/work/MLord/MLord/feature/library/src/main/kotlin/com/mlord/feature/library/LibraryScreen.kt:62:35 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+w: file:///home/runner/work/MLord/MLord/feature/library/src/main/kotlin/com/mlord/feature/library/LibraryScreen.kt:114:50 'val Icons.Outlined.Sort: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.Sort.
+w: file:///home/runner/work/MLord/MLord/feature/library/src/main/kotlin/com/mlord/feature/library/LibraryScreen.kt:122:40 'val Icons.Outlined.ViewList: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.ViewList.
+
+> Task :feature:history:exportReleaseConsumerProguardFiles
+> Task :feature:feed:javaPreCompileRelease FROM-CACHE
+> Task :feature:settings:generateReleaseResources FROM-CACHE
+> Task :feature:settings:packageReleaseResources
+> Task :feature:settings:processReleaseNavigationResources FROM-CACHE
+> Task :feature:settings:parseReleaseLocalResources FROM-CACHE
+> Task :feature:settings:generateReleaseRFile FROM-CACHE
+> Task :feature:library:compileReleaseJavaWithJavac
+> Task :feature:feed:kaptReleaseKotlin
+> Task :feature:library:transformReleaseClassesWithAsm
+> Task :feature:library:mergeReleaseGeneratedProguardFiles
+> Task :feature:library:exportReleaseConsumerProguardFiles
+> Task :feature:settings:javaPreCompileRelease FROM-CACHE
+> Task :feature:details:generateReleaseResources FROM-CACHE
+> Task :feature:details:packageReleaseResources
+> Task :feature:settings:kaptGenerateStubsReleaseKotlin
+> Task :feature:details:processReleaseNavigationResources FROM-CACHE
+> Task :feature:details:parseReleaseLocalResources FROM-CACHE
+> Task :feature:details:generateReleaseRFile FROM-CACHE
+
+> Task :feature:feed:compileReleaseKotlin
+w: file:///home/runner/work/MLord/MLord/feature/feed/src/main/kotlin/com/mlord/feature/feed/FeedScreen.kt:57:32 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+
+> Task :feature:feed:compileReleaseJavaWithJavac
+> Task :feature:feed:transformReleaseClassesWithAsm
+> Task :feature:feed:mergeReleaseGeneratedProguardFiles
+> Task :feature:settings:kaptReleaseKotlin
+> Task :feature:details:kaptGenerateStubsReleaseKotlin
+> Task :feature:details:kaptReleaseKotlin
+
+> Task :feature:settings:compileReleaseKotlin
+w: file:///home/runner/work/MLord/MLord/feature/settings/src/main/kotlin/com/mlord/feature/settings/SettingsScreen.kt:74:36 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+
+> Task :feature:feed:exportReleaseConsumerProguardFiles
+> Task :feature:details:javaPreCompileRelease FROM-CACHE
+> Task :feature:search:generateReleaseResources FROM-CACHE
+> Task :feature:search:packageReleaseResources
+> Task :feature:search:processReleaseNavigationResources FROM-CACHE
+> Task :feature:search:parseReleaseLocalResources FROM-CACHE
+> Task :feature:search:generateReleaseRFile FROM-CACHE
+> Task :feature:settings:compileReleaseJavaWithJavac
+
+> Task :feature:details:compileReleaseKotlin
+w: file:///home/runner/work/MLord/MLord/feature/details/src/main/kotlin/com/mlord/feature/details/DetailsScreen.kt:78:35 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+
+> Task :feature:settings:transformReleaseClassesWithAsm
+> Task :feature:settings:mergeReleaseGeneratedProguardFiles
+> Task :feature:settings:exportReleaseConsumerProguardFiles
+> Task :feature:search:kaptGenerateStubsReleaseKotlin
+> Task :feature:search:javaPreCompileRelease FROM-CACHE
+> Task :core:designsystem:mergeReleaseGeneratedProguardFiles
+> Task :feature:details:compileReleaseJavaWithJavac
+> Task :core:designsystem:exportReleaseConsumerProguardFiles
+> Task :feature:details:transformReleaseClassesWithAsm
+> Task :core:common:mergeReleaseGeneratedProguardFiles
+> Task :feature:details:mergeReleaseGeneratedProguardFiles
+> Task :feature:details:exportReleaseConsumerProguardFiles
+> Task :core:common:exportReleaseConsumerProguardFiles
+> Task :core:common:prepareReleaseArtProfile
+> Task :data:prepareReleaseArtProfile
+> Task :core:designsystem:prepareReleaseArtProfile
+> Task :feature:details:prepareReleaseArtProfile
+> Task :feature:feed:prepareReleaseArtProfile
+> Task :feature:history:prepareReleaseArtProfile
+> Task :feature:search:prepareReleaseArtProfile
+> Task :feature:settings:prepareReleaseArtProfile
+> Task :feature:library:prepareReleaseArtProfile
+> Task :data:bundleLibCompileToJarRelease
+> Task :feature:details:bundleLibCompileToJarRelease
+> Task :feature:feed:bundleLibCompileToJarRelease
+> Task :feature:history:bundleLibCompileToJarRelease
+> Task :feature:settings:bundleLibCompileToJarRelease
+> Task :feature:library:bundleLibCompileToJarRelease
+> Task :feature:history:bundleLibRuntimeToJarRelease
+> Task :data:bundleLibRuntimeToJarRelease
+> Task :feature:library:bundleLibRuntimeToJarRelease
+> Task :feature:feed:bundleLibRuntimeToJarRelease
+> Task :feature:settings:bundleLibRuntimeToJarRelease
+> Task :feature:details:bundleLibRuntimeToJarRelease
+> Task :data:writeReleaseAarMetadata
+> Task :core:common:writeReleaseAarMetadata
+> Task :feature:details:writeReleaseAarMetadata
+> Task :core:designsystem:writeReleaseAarMetadata
+> Task :feature:feed:writeReleaseAarMetadata
+> Task :feature:history:writeReleaseAarMetadata
+> Task :feature:search:writeReleaseAarMetadata
+> Task :feature:library:writeReleaseAarMetadata
+> Task :data:extractDeepLinksRelease FROM-CACHE
+> Task :data:processReleaseManifest FROM-CACHE
+> Task :core:common:extractDeepLinksRelease FROM-CACHE
+> Task :core:common:processReleaseManifest FROM-CACHE
+> Task :core:designsystem:extractDeepLinksRelease FROM-CACHE
+> Task :core:designsystem:processReleaseManifest FROM-CACHE
+> Task :feature:details:extractDeepLinksRelease FROM-CACHE
+> Task :feature:details:processReleaseManifest FROM-CACHE
+> Task :feature:feed:extractDeepLinksRelease FROM-CACHE
+> Task :feature:feed:processReleaseManifest FROM-CACHE
+> Task :feature:history:extractDeepLinksRelease FROM-CACHE
+> Task :feature:history:processReleaseManifest FROM-CACHE
+> Task :feature:library:extractDeepLinksRelease FROM-CACHE
+> Task :feature:library:processReleaseManifest FROM-CACHE
+> Task :feature:search:extractDeepLinksRelease FROM-CACHE
+> Task :feature:search:processReleaseManifest FROM-CACHE
+> Task :feature:settings:extractDeepLinksRelease FROM-CACHE
+> Task :feature:settings:processReleaseManifest FROM-CACHE
+> Task :data:mapReleaseSourceSetPaths
+> Task :feature:settings:writeReleaseAarMetadata
+> Task :data:compileReleaseLibraryResources
+> Task :core:designsystem:mapReleaseSourceSetPaths
+> Task :core:common:mapReleaseSourceSetPaths
+> Task :core:common:compileReleaseLibraryResources FROM-CACHE
+> Task :feature:details:mapReleaseSourceSetPaths
+> Task :feature:details:compileReleaseLibraryResources
+> Task :feature:feed:mapReleaseSourceSetPaths
+> Task :feature:feed:compileReleaseLibraryResources
+> Task :feature:history:mapReleaseSourceSetPaths
+> Task :feature:history:compileReleaseLibraryResources
+> Task :feature:library:mapReleaseSourceSetPaths
+> Task :core:designsystem:compileReleaseLibraryResources
+> Task :feature:search:mapReleaseSourceSetPaths
+> Task :feature:library:compileReleaseLibraryResources
+> Task :feature:search:compileReleaseLibraryResources
+> Task :feature:settings:mapReleaseSourceSetPaths
+> Task :data:compressReleaseJavaRes
+> Task :core:common:compressReleaseJavaRes
+> Task :core:designsystem:compressReleaseJavaRes
+> Task :feature:settings:compileReleaseLibraryResources
+> Task :feature:details:compressReleaseJavaRes
+> Task :feature:feed:compressReleaseJavaRes
+> Task :feature:search:kaptReleaseKotlin
+> Task :feature:history:compressReleaseJavaRes
+> Task :feature:library:compressReleaseJavaRes
+> Task :data:generateReleaseAssets UP-TO-DATE
+> Task :feature:settings:compressReleaseJavaRes
+> Task :core:common:generateReleaseAssets UP-TO-DATE
+> Task :data:mergeReleaseAssets
+> Task :core:designsystem:generateReleaseAssets UP-TO-DATE
+> Task :core:common:mergeReleaseAssets
+> Task :feature:details:generateReleaseAssets UP-TO-DATE
+> Task :core:designsystem:mergeReleaseAssets
+> Task :feature:feed:generateReleaseAssets UP-TO-DATE
+> Task :feature:details:mergeReleaseAssets
+> Task :feature:history:generateReleaseAssets UP-TO-DATE
+> Task :feature:feed:mergeReleaseAssets
+> Task :feature:library:generateReleaseAssets UP-TO-DATE
+> Task :feature:history:mergeReleaseAssets
+> Task :feature:search:generateReleaseAssets UP-TO-DATE
+> Task :feature:library:mergeReleaseAssets
+> Task :feature:settings:generateReleaseAssets UP-TO-DATE
+> Task :feature:search:mergeReleaseAssets
+> Task :feature:settings:mergeReleaseAssets
+> Task :data:checkReleaseAarMetadata
+> Task :data:stripReleaseDebugSymbols NO-SOURCE
+> Task :core:common:checkReleaseAarMetadata
+> Task :data:copyReleaseJniLibsProjectAndLocalJars
+> Task :data:extractDeepLinksForAarRelease FROM-CACHE
+> Task :core:common:stripReleaseDebugSymbols NO-SOURCE
+> Task :data:extractReleaseAnnotations
+> Task :data:mergeReleaseConsumerProguardFiles
+> Task :core:common:copyReleaseJniLibsProjectAndLocalJars
+> Task :data:mergeReleaseJavaResource
+> Task :core:common:extractDeepLinksForAarRelease FROM-CACHE
+> Task :core:common:extractReleaseAnnotations
+> Task :core:common:mergeReleaseConsumerProguardFiles
+> Task :data:mergeReleaseResources
+> Task :data:syncReleaseLibJars
+> Task :data:bundleReleaseAar
+> Task :core:common:mergeReleaseJavaResource
+> Task :core:common:syncReleaseLibJars
+> Task :core:common:bundleReleaseAar
+> Task :core:common:mergeReleaseResources
+> Task :core:common:verifyReleaseResources
+> Task :core:common:assembleRelease
+> Task :core:designsystem:checkReleaseAarMetadata
+> Task :core:designsystem:stripReleaseDebugSymbols NO-SOURCE
+> Task :core:designsystem:copyReleaseJniLibsProjectAndLocalJars
+> Task :core:designsystem:extractDeepLinksForAarRelease FROM-CACHE
+> Task :core:designsystem:extractReleaseAnnotations
+> Task :core:designsystem:mergeReleaseConsumerProguardFiles
+
+> Task :feature:search:compileReleaseKotlin
+w: file:///home/runner/work/MLord/MLord/feature/search/src/main/kotlin/com/mlord/feature/search/SearchScreen.kt:61:34 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+
+> Task :core:designsystem:mergeReleaseJavaResource
+> Task :core:designsystem:syncReleaseLibJars
+> Task :data:verifyReleaseResources
+> Task :data:assembleRelease
+> Task :core:designsystem:bundleReleaseAar
+> Task :feature:search:compileReleaseJavaWithJavac
+> Task :feature:details:checkReleaseAarMetadata
+> Task :feature:search:compressReleaseJavaRes
+> Task :feature:details:stripReleaseDebugSymbols NO-SOURCE
+> Task :feature:details:copyReleaseJniLibsProjectAndLocalJars
+> Task :feature:details:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:search:transformReleaseClassesWithAsm
+> Task :feature:details:extractReleaseAnnotations
+> Task :feature:search:mergeReleaseGeneratedProguardFiles
+> Task :feature:details:mergeReleaseConsumerProguardFiles
+> Task :feature:details:mergeReleaseJavaResource
+> Task :feature:search:exportReleaseConsumerProguardFiles
+> Task :feature:search:bundleLibCompileToJarRelease
+> Task :feature:search:bundleLibRuntimeToJarRelease
+> Task :feature:details:syncReleaseLibJars
+> Task :feature:details:bundleReleaseAar
+> Task :core:designsystem:mergeReleaseResources
+> Task :feature:feed:checkReleaseAarMetadata
+> Task :feature:feed:stripReleaseDebugSymbols NO-SOURCE
+> Task :feature:details:mergeReleaseResources
+> Task :feature:feed:copyReleaseJniLibsProjectAndLocalJars
+> Task :feature:feed:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:feed:extractReleaseAnnotations
+> Task :feature:feed:mergeReleaseConsumerProguardFiles
+> Task :feature:feed:mergeReleaseJavaResource
+> Task :feature:feed:syncReleaseLibJars
+> Task :feature:feed:bundleReleaseAar
+> Task :feature:details:verifyReleaseResources
+> Task :feature:details:assembleRelease
+> Task :feature:history:checkReleaseAarMetadata
+> Task :feature:history:stripReleaseDebugSymbols NO-SOURCE
+> Task :feature:feed:mergeReleaseResources
+> Task :feature:history:copyReleaseJniLibsProjectAndLocalJars
+> Task :feature:history:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:history:extractReleaseAnnotations
+> Task :feature:history:mergeReleaseConsumerProguardFiles
+> Task :core:designsystem:verifyReleaseResources
+> Task :core:designsystem:assembleRelease
+> Task :feature:history:mergeReleaseJavaResource
+> Task :feature:library:checkReleaseAarMetadata
+> Task :feature:library:stripReleaseDebugSymbols NO-SOURCE
+> Task :feature:feed:verifyReleaseResources
+> Task :feature:feed:assembleRelease
+> Task :feature:library:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:library:extractReleaseAnnotations
+> Task :feature:library:mergeReleaseConsumerProguardFiles
+> Task :feature:library:mergeReleaseJavaResource
+> Task :feature:library:copyReleaseJniLibsProjectAndLocalJars
+> Task :feature:library:syncReleaseLibJars
+> Task :feature:library:bundleReleaseAar
+> Task :feature:history:mergeReleaseResources
+> Task :feature:history:syncReleaseLibJars
+> Task :feature:history:bundleReleaseAar
+> Task :feature:search:checkReleaseAarMetadata
+> Task :feature:search:stripReleaseDebugSymbols NO-SOURCE
+> Task :feature:library:mergeReleaseResources
+> Task :feature:search:copyReleaseJniLibsProjectAndLocalJars
+> Task :feature:search:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:search:extractReleaseAnnotations
+> Task :feature:search:mergeReleaseConsumerProguardFiles
+> Task :feature:search:mergeReleaseJavaResource
+> Task :feature:search:syncReleaseLibJars
+> Task :feature:search:bundleReleaseAar
+> Task :feature:history:verifyReleaseResources
+> Task :feature:history:assembleRelease
+> Task :feature:settings:checkReleaseAarMetadata
+> Task :feature:settings:stripReleaseDebugSymbols NO-SOURCE
+> Task :feature:settings:copyReleaseJniLibsProjectAndLocalJars
+> Task :feature:settings:extractDeepLinksForAarRelease FROM-CACHE
+> Task :feature:settings:extractReleaseAnnotations
+> Task :feature:settings:mergeReleaseConsumerProguardFiles
+> Task :feature:search:mergeReleaseResources
+> Task :feature:settings:mergeReleaseJavaResource
+> Task :feature:settings:syncReleaseLibJars
+> Task :feature:library:verifyReleaseResources
+> Task :feature:library:assembleRelease
+> Task :feature:settings:bundleReleaseAar
+> Task :feature:search:verifyReleaseResources
+> Task :feature:search:assembleRelease
+> Task :feature:settings:mergeReleaseResources
+> Task :feature:settings:verifyReleaseResources
+> Task :feature:settings:assembleRelease
+> Task :app:mergeLibDexDebug
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugJniLibFolders
+> Task :app:mergeProjectDexDebug
+> Task :app:mergeDebugNativeLibs
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so. Run with --info option to learn more.
+
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders
+> Task :app:mergeReleaseNativeLibs
+> Task :app:checkReleaseDuplicateClasses
+
+> Task :app:stripReleaseDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so. Run with --info option to learn more.
+
+> Task :app:mergeReleaseArtProfile
+> Task :app:extractReleaseNativeSymbolTables
+> Task :app:buildKotlinToolingMetadata
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:generateReleaseBuildConfig
+> Task :app:generateReleaseResources FROM-CACHE
+> Task :app:packageReleaseResources
+> Task :app:processReleaseNavigationResources FROM-CACHE
+> Task :app:parseReleaseLocalResources FROM-CACHE
+> Task :app:generateReleaseRFile FROM-CACHE
+> Task :app:javaPreCompileRelease FROM-CACHE
+> Task :app:checkReleaseAarMetadata
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:compileReleaseNavigationResources FROM-CACHE
+> Task :app:kaptGenerateStubsReleaseKotlin
+> Task :app:mergeReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease FROM-CACHE
+> Task :app:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :app:processReleaseManifestForPackage
+> Task :app:processReleaseResources
+> Task :app:mergeReleaseStartupProfile
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseAssets
+> Task :app:compressReleaseAssets
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:collectReleaseDependencies
+> Task :app:kaptReleaseKotlin
+> Task :app:sdkReleaseDependencyData
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+
+> Task :app:compileReleaseKotlin
+w: file:///home/runner/work/MLord/MLord/app/src/main/kotlin/com/mlord/app/MainActivity.kt:32:44 'fun <reified VM : ViewModel> hiltViewModel(viewModelStoreOwner: ViewModelStoreOwner = ..., key: String? = ...): VM' is deprecated. Moved to package: androidx.hilt.lifecycle.viewmodel.compose.
+w: file:///home/runner/work/MLord/MLord/app/src/main/kotlin/com/mlord/app/ui/PlaceholderScreens.kt:90:39 'val Icons.Outlined.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Outlined.MenuBook.
+
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:hiltCollectClassesRelease
+> Task :app:hiltAggregateDepsRelease FROM-CACHE
+> Task :app:hiltJavaCompileRelease
+> Task :app:compressReleaseJavaRes
+> Task :app:mergeReleaseJavaResource
+> Task :app:transformReleaseClassesWithAsm
+> Task :app:mergeReleaseGeneratedProguardFiles
+> Task :app:lintAnalyzeDebug
+> Task :app:expandReleaseArtProfileWildcards
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///home/runner/work/MLord/MLord/app/build/reports/lint-results-debug.html
+Wrote SARIF report to file:///home/runner/work/MLord/MLord/app/build/reports/lint-results-debug.sarif
+
+> Task :app:lintDebug
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+> Task :app:produceReleaseComposeMapping
+> Task :app:reportReleaseComposeMappingErrors
+> Task :app:minifyReleaseWithR8
+> Task :app:mergeReleaseComposeMapping
+> Task :app:convertShrunkResourcesToBinaryRelease
+> Task :app:optimizeReleaseResources
+> Task :app:compileReleaseArtProfile
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797000599283.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/MLord/MLord/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 7m 17s
+912 actionable tasks: 795 executed, 117 from cache

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MLord</string>
+    <string name="nav_history">History</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_feed">Feed</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="explore_title">Explore</string>
+    <string name="explore_empty_title">Sources are coming</string>
+    <string name="explore_empty_body">Repositories and extensions will appear here in phase two.</string>
+    <string name="reader_title">Reader</string>
+    <string name="reader_placeholder_title">The reader is coming soon</string>
+    <string name="reader_placeholder_body">This is a temporary screen. The full reader has its own phase.</string>
+</resources>

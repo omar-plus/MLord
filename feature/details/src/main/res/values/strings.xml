@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="det_back">رجوع</string>
+    <string name="det_share">مشاركة</string>
+    <string name="det_share_text">%1$s — من تطبيق MLord</string>
+    <string name="det_synopsis">الوصف</string>
+    <string name="det_read_more">اقرأ المزيد</string>
+    <string name="det_read_less">اقرأ أقل</string>
+    <string name="det_chapters">الفصول (%1$d)</string>
+    <string name="det_chapter">الفصل %1$s</string>
+    <string name="det_pages">%1$d صفحة</string>
+    <string name="det_sort">عكس الترتيب</string>
+    <string name="det_add_library">أضف للمكتبة</string>
+    <string name="det_remove_library">أزل من المكتبة</string>
+    <string name="det_start_reading">ابدأ القراءة</string>
+    <string name="det_continue_reading">تابع القراءة</string>
+    <string name="det_no_chapters_title">لا فصول بعد</string>
+    <string name="det_no_chapters_body">ستظهر الفصول هنا عند توفرها.</string>
+    <string name="status_ongoing">مستمر</string>
+    <string name="status_completed">مكتمل</string>
+    <string name="status_hiatus">متوقف مؤقتاً</string>
+    <string name="genre_action">أكشن</string>
+    <string name="genre_romance">رومانسية</string>
+    <string name="genre_fantasy">فانتازيا</string>
+    <string name="genre_adventure">مغامرة</string>
+    <string name="genre_comedy">كوميديا</string>
+    <string name="genre_drama">دراما</string>
+    <string name="genre_mystery">غموض</string>
+    <string name="genre_horror">رعب</string>
+    <string name="genre_slice_of_life">شريحة من الحياة</string>
+    <string name="genre_sci_fi">خيال علمي</string>
+    <string name="genre_sports">رياضة</string>
+    <string name="genre_supernatural">خارق للطبيعة</string>
+</resources>

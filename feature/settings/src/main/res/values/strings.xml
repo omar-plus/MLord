@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="set_username">\@guest</string>
+    <string name="set_display_name">ضيف</string>
+    <string name="set_section_display">العرض والظهور</string>
+    <string name="set_language">اللغة</string>
+    <string name="set_theme">الوضع</string>
+    <string name="set_font_size">حجم الخط</string>
+    <string name="set_section_reader">القارئ</string>
+    <string name="set_reading_direction">اتجاه القراءة</string>
+    <string name="set_direction_rtl">من اليمين إلى اليسار</string>
+    <string name="set_direction_ltr">من اليسار إلى اليمين</string>
+    <string name="set_keep_screen_on">إبقاء الشاشة مضاءة</string>
+    <string name="set_keep_screen_on_hint">لا تنطفئ الشاشة أثناء القراءة</string>
+    <string name="set_reader_background">لون خلفية القارئ</string>
+    <string name="set_section_notifications">الإشعارات</string>
+    <string name="set_new_chapters">إشعارات الفصول الجديدة</string>
+    <string name="set_new_chapters_hint">إشعار عند نزول فصل جديد لأعمال المكتبة</string>
+    <string name="set_section_sources">المصادر</string>
+    <string name="set_repositories">المستودعات</string>
+    <string name="set_repositories_empty">لا مستودعات مضافة</string>
+    <string name="set_extensions_installed">الإضافات المثبتة</string>
+    <string name="set_extensions_installed_value">%1$d إضافة</string>
+    <string name="set_extensions_available">الإضافات المتاحة</string>
+    <string name="set_extensions_available_value">%1$d إضافة</string>
+    <string name="set_sources_empty_body">محرك المصادر والإضافات يصل في المرحلة الثانية. ستتمكن هنا من إضافة المستودعات وتثبيت الإضافات.</string>
+    <string name="set_section_about">حول</string>
+    <string name="set_app_summary">MLord قارئ مانجا عربي، سريع وهادئ.</string>
+    <string name="set_version">الإصدار</string>
+    <string name="set_licenses">التراخيص</string>
+    <string name="set_licenses_body">يستخدم التطبيق Jetpack Compose وMaterial 3 وHilt وCoil وDataStore وkotlinx.serialization. خط IBM Plex Sans Arabic مرخّص بموجب SIL Open Font License 1.1.</string>
+    <string name="set_close">إغلاق</string>
+    <string name="theme_system">حسب النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_black">أسود</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+    <string name="font_small">صغير</string>
+    <string name="font_normal">عادي</string>
+    <string name="font_large">كبير</string>
+    <string name="font_xlarge">كبير جداً</string>
+    <string name="reader_bg_paper">ورقي</string>
+    <string name="reader_bg_sepia">بيج</string>
+    <string name="reader_bg_dark">داكن</string>
+    <string name="reader_bg_black">أسود</string>
+</resources>
