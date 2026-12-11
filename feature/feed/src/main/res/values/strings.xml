@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feed_title">الموجز</string>
+    <string name="feed_new">جديد</string>
+    <string name="feed_chapter">الفصل %1$s</string>
+    <string name="feed_today">اليوم</string>
+    <string name="feed_yesterday">أمس</string>
+    <string name="feed_empty_title">لا فصول جديدة بعد</string>
+    <string name="feed_empty_body">أضف أعمالاً إلى مكتبتك ليظهر هنا كل فصل جديد منها فقط.</string>
+    <string name="feed_empty_action">استكشف الآن</string>
+    <string name="feed_no_chapters_title">لا فصول في الموجز</string>
+    <string name="feed_no_chapters_body">اسحب للأسفل للتحديث.</string>
+</resources>

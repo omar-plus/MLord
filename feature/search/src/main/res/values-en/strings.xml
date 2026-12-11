@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_hint">Search titles or authors</string>
+    <string name="search_back">Back</string>
+    <string name="search_clear_query">Clear text</string>
+    <string name="search_recent">Recent searches</string>
+    <string name="search_clear_recent">Clear</string>
+    <string name="search_idle_title">Search every title</string>
+    <string name="search_idle_body">Type part of a title or an author name.</string>
+    <string name="search_no_results_title">No results for “%1$s”</string>
+    <string name="search_no_results_body">Try a shorter word or another name.</string>
+</resources>

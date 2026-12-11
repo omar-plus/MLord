@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lib_title">مكتبتي</string>
+    <string name="lib_search_hint">ابحث في المكتبة</string>
+    <string name="lib_grid">عرض شبكة</string>
+    <string name="lib_list">عرض قائمة</string>
+    <string name="lib_view_grid">تبديل إلى الشبكة</string>
+    <string name="lib_view_list">تبديل إلى القائمة</string>
+    <string name="lib_sort">ترتيب</string>
+    <string name="lib_sort_recent">الأحدث</string>
+    <string name="lib_sort_unread">الأكثر فصولاً غير مقروءة</string>
+    <string name="lib_sort_title">أبجدياً</string>
+    <string name="lib_close">إغلاق</string>
+    <string name="lib_empty_title">مكتبتك فارغة</string>
+    <string name="lib_empty_body">أضف أعمالاً من صفحة التفاصيل لتصل إليها بسرعة.</string>
+    <string name="lib_empty_action">استكشف الآن</string>
+    <string name="lib_no_match_title">لا نتائج داخل المكتبة</string>
+    <string name="lib_no_match_body">جرّب كلمة أخرى من العنوان أو اسم المؤلف.</string>
+    <string name="lib_chapters">%1$d فصل</string>
+    <string name="lib_count">%1$d عمل</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hist_title">السجل</string>
+    <string name="hist_search_hint">ابحث في السجل</string>
+    <string name="hist_search_all">بحث في كل الأعمال</string>
+    <string name="hist_explore">استكشاف</string>
+    <string name="hist_clear">مسح السجل</string>
+    <string name="hist_clear_title">مسح السجل كله؟</string>
+    <string name="hist_clear_message">سيُحذف كل سجل القراءة. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="hist_clear_confirm">امسح</string>
+    <string name="hist_cancel">إلغاء</string>
+    <string name="hist_empty_title">السجل فارغ</string>
+    <string name="hist_empty_body">افتح أي عمل لتجد هنا آخر ما قرأته.</string>
+    <string name="hist_no_match_title">لا نتائج</string>
+    <string name="hist_no_match_body">جرّب كلمة أخرى من العنوان أو اسم المؤلف.</string>
+    <string name="hist_deleted">حُذف من السجل</string>
+    <string name="hist_undo">تراجع</string>
+    <string name="hist_today">اليوم</string>
+    <string name="hist_yesterday">أمس</string>
+    <string name="hist_chapter">الفصل %1$s</string>
+</resources>

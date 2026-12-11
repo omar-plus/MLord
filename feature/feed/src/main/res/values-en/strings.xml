@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feed_title">Feed</string>
+    <string name="feed_new">New</string>
+    <string name="feed_chapter">Chapter %1$s</string>
+    <string name="feed_today">Today</string>
+    <string name="feed_yesterday">Yesterday</string>
+    <string name="feed_empty_title">No chapters yet</string>
+    <string name="feed_empty_body">Add titles to your library and only their new chapters will appear here.</string>
+    <string name="feed_empty_action">Explore now</string>
+    <string name="feed_no_chapters_title">Nothing in the feed</string>
+    <string name="feed_no_chapters_body">Pull down to refresh.</string>
+</resources>
