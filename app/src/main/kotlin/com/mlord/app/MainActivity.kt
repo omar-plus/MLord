@@ -12,6 +12,7 @@ import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.os.LocaleListCompat
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.mlord.app.navigation.MLordNavHost
 import com.mlord.core.designsystem.theme.MLordTheme
 import com.mlord.domain.model.AppLanguage
 import dagger.hilt.android.AndroidEntryPoint
