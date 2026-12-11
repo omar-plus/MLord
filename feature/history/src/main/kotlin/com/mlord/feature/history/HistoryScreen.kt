@@ -25,6 +25,7 @@ import androidx.compose.material.icons.outlined.Explore
 import androidx.compose.material.icons.outlined.History
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -330,6 +331,7 @@ private fun dayLabel(bucket: DayBucket, timestamp: Long, locale: Locale): String
     DayBucket.EARLIER -> DateFormats.fullDate(timestamp, locale)
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun SwipeableHistoryRow(
     entry: HistoryEntry,

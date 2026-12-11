@@ -2,7 +2,6 @@ package com.mlord.core.designsystem.component
 
 import androidx.compose.animation.AnimatedVisibilityScope
 import androidx.compose.animation.SharedTransitionScope
-import androidx.compose.animation.rememberSharedContentState
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 
