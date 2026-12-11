@@ -220,7 +220,7 @@ object FakeCatalog {
                 ),
             )
         }
-        list.sortedBy { it.number.order }
+        manga.id to list.sortedBy { it.number.order }
     }
 
     fun initialReadChapterIds(): Set<String> = buildSet {
