@@ -17,8 +17,8 @@ fun Modifier.sharedCover(
     key: String,
 ): Modifier {
     if (sharedTransitionScope == null || animatedVisibilityScope == null) return this
-    val state = rememberSharedContentState(key = key)
     return with(sharedTransitionScope) {
+        val state = rememberSharedContentState(key = key)
         this@sharedCover.sharedElement(state, animatedVisibilityScope)
     }
 }
