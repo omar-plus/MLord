@@ -2,16 +2,13 @@ package com.mlord.data.fake
 
 import com.mlord.domain.model.Chapter
 import com.mlord.domain.model.Manga
-import javax.inject.Inject
-import javax.inject.Singleton
 import kotlinx.coroutines.flow.MutableStateFlow
 
 /**
  * Single in-memory store for the demo phase. It is the only place that holds
  * mutable demo state, so every repository sees the same library and read state.
  */
-@Singleton
-class FakeDataSource @Inject constructor(
+class FakeDataSource(
     now: () -> Long = System::currentTimeMillis,
 ) {
     private val startedAt = now()

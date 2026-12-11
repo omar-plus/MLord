@@ -5,6 +5,7 @@ import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.preferencesDataStoreFile
+import com.mlord.data.fake.FakeDataSource
 import com.mlord.data.settings.DataStoreSettingsRepository
 import com.mlord.data.repository.FakeFeedRepository
 import com.mlord.data.repository.InMemoryHistoryRepository
@@ -27,6 +28,10 @@ import kotlinx.coroutines.SupervisorJob
 @Module
 @InstallIn(SingletonComponent::class)
 object DataStoreModule {
+
+    @Provides
+    @Singleton
+    fun provideFakeDataSource(): FakeDataSource = FakeDataSource()
 
     @Provides
     @Singleton
