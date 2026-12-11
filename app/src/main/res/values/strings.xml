@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MLord</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_library">مكتبتي</string>
+    <string name="nav_feed">الموجز</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="action_back">رجوع</string>
+    <string name="explore_title">استكشاف</string>
+    <string name="explore_empty_title">المصادر قادمة</string>
+    <string name="explore_empty_body">ستظهر هنا المستودعات والإضافات في المرحلة الثانية من التطبيق.</string>
+    <string name="reader_title">القارئ</string>
+    <string name="reader_placeholder_title">القارئ قادم قريباً</string>
+    <string name="reader_placeholder_body">هذه شاشة مؤقتة. القارئ الكامل له مرحلة مستقلة.</string>
+</resources>
